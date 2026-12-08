@@ -4,4 +4,5 @@ Author of jasper-modular-library, a modular layer for JasperReports and Spring B
 
 Articles about the library: habr.com/ru/users/hhdevr
 Stack: Java 17–25, Spring Boot 3–4, WebFlux, PostgreSQL, Kafka, RabbitMQ, R2DBC, Kubernetes
+
 Contact: hhdevr@gmail.com, Telegram @hhdevr
